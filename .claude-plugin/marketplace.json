@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "alex-skills",
-      "description": "Alex's skill set: design/UI (ui-ux-pro-max, taste, impeccable, frontend-design...), agent-browser, find-skills, xlsx and more",
+      "description": "Alex's skill set: design/UI (ui-ux-pro-max, taste, impeccable, frontend-design...), agent-browser, find-skills, xlsx and more, grill-me",
       "source": "./",
       "strict": false,
       "skills": [
@@ -27,6 +27,8 @@
         "./skills/doc-coauthoring",
         "./skills/find-skills",
         "./skills/frontend-design",
+        "./skills/grill-me",
+        "./skills/grilling",
         "./skills/impeccable",
         "./skills/internal-comms",
         "./skills/mcp-builder",
@@ -40,6 +42,22 @@
         "./skills/webapp-testing",
         "./skills/xlsx"
       ]
+    },
+    {
+      "name": "superpowers",
+      "description": "obra/superpowers: TDD, debugging, planning, code review workflows (installed from upstream GitHub)",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers"
+      }
+    },
+    {
+      "name": "watch",
+      "description": "bradautomates/claude-video: /watch lets Claude watch a video (frames + transcript). Needs ffmpeg and yt-dlp.",
+      "source": {
+        "source": "github",
+        "repo": "bradautomates/claude-video"
+      }
     }
   ]
 }

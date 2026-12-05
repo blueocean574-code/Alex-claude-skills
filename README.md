@@ -2,12 +2,20 @@
 
 Alex의 Claude Code 스킬 모음입니다. 이 저장소 하나를 기준으로 모든 컴퓨터와 클라우드 세션의 스킬을 맞춥니다.
 
-## 들어 있는 스킬 (25개)
+## 들어 있는 것
+
+### alex-skills 플러그인 (이 저장소의 `skills/`, 27개)
 
 - 디자인/UI: ui-ux-pro-max, design, design-system, ui-styling, brand, banner-design, slides (nextlevelbuilder/ui-ux-pro-max-skill), taste-skill (Leonxlnx/taste-skill), impeccable (pbakaus/impeccable)
 - 브라우저: agent-browser (vercel-labs/agent-browser), webapp-testing
 - 스킬 찾기: find-skills (vercel-labs/skills)
+- 질문 공세: grill-me, grilling (mattpocock/skills)
 - Anthropic 공식 (anthropics/skills): xlsx, frontend-design, canvas-design, algorithmic-art, theme-factory, brand-guidelines, doc-coauthoring, internal-comms, mcp-builder, slack-gif-creator, web-artifacts-builder, academy-guide, discernment-nudge
+
+### 원래 저장소에서 바로 받는 플러그인
+
+- superpowers (obra/superpowers)
+- watch (bradautomates/claude-video) — `/watch`로 영상 보기, ffmpeg와 yt-dlp 필요
 
 각 스킬은 원래 저장소의 라이선스를 따릅니다.
 
@@ -18,6 +26,8 @@ Claude Code 안에서:
 ```
 /plugin marketplace add blueocean574-code/Alex-claude-skills
 /plugin install alex-skills@alex-claude-skills
+/plugin install superpowers@alex-claude-skills
+/plugin install watch@alex-claude-skills
 ```
 
 저장소가 비공개라서 그 PC에 GitHub 로그인(`gh auth login` 또는 git 자격 증명)이 되어 있어야 합니다.
@@ -37,6 +47,22 @@ npm i -g agent-browser && agent-browser install
 ```bash
 npx get-shit-done-cc@latest --claude --global
 ```
+
+```bash
+uv tool install graphifyy && graphify install
+```
+
+```bash
+uv tool install --python 3.13 "headroom-ai[all]"
+```
+
+headroom은 Claude Code를 감싸는 토큰 절약 프록시입니다. 쓸 때는 `claude` 대신 `headroom wrap claude`로 실행합니다.
+
+```bash
+pip install yt-dlp
+```
+
+ffmpeg는 운영체제 패키지로 설치합니다 (macOS: `brew install ffmpeg`).
 
 ## 클라우드 세션 (claude.ai/code)
 
