@@ -1,0 +1,45 @@
+{
+  "name": "alex-claude-skills",
+  "owner": {
+    "name": "blueocean574-code"
+  },
+  "metadata": {
+    "description": "Alex's personal Claude Code skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "alex-skills",
+      "description": "Alex's skill set: design/UI (ui-ux-pro-max, taste, impeccable, frontend-design...), agent-browser, find-skills, xlsx and more",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/academy-guide",
+        "./skills/agent-browser",
+        "./skills/algorithmic-art",
+        "./skills/banner-design",
+        "./skills/brand",
+        "./skills/brand-guidelines",
+        "./skills/canvas-design",
+        "./skills/design",
+        "./skills/design-system",
+        "./skills/discernment-nudge",
+        "./skills/doc-coauthoring",
+        "./skills/find-skills",
+        "./skills/frontend-design",
+        "./skills/impeccable",
+        "./skills/internal-comms",
+        "./skills/mcp-builder",
+        "./skills/slack-gif-creator",
+        "./skills/slides",
+        "./skills/taste-skill",
+        "./skills/theme-factory",
+        "./skills/ui-styling",
+        "./skills/ui-ux-pro-max",
+        "./skills/web-artifacts-builder",
+        "./skills/webapp-testing",
+        "./skills/xlsx"
+      ]
+    }
+  ]
+}
