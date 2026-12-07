@@ -64,6 +64,27 @@ pip install yt-dlp
 
 ffmpeg는 운영체제 패키지로 설치합니다 (macOS: `brew install ffmpeg`).
 
+### claude-mem (세션 간 기억)
+
+Claude Code 안에서:
+
+```
+/plugin marketplace add thedotmack/claude-mem
+/plugin install claude-mem@thedotmack
+```
+
+그다음 터미널에서 실행하면 브라우저에 설정 화면이 열립니다:
+
+```bash
+npx claude-mem install --setup browser
+```
+
+기억은 그 PC의 `~/.claude-mem`에 저장됩니다. 익명 사용 통계가 기본으로 켜져 있으며, `npx claude-mem telemetry disable`로 끌 수 있습니다.
+
+### OpenMausBot (데스크톱 앱)
+
+https://github.com/milind-soni/OpenMausBot/releases/latest 에서 운영체제에 맞는 설치 파일(macOS .dmg, Windows .exe, Ubuntu .deb)을 받아 설치합니다. 내 PC의 `claude` CLI를 사용합니다.
+
 ## 클라우드 세션 (claude.ai/code)
 
 `scripts/cloud-setup.sh` 내용이 클라우드 환경의 설정 스크립트로 등록되어 있어서 새 세션마다 자동으로 설치됩니다.
