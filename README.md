@@ -4,12 +4,13 @@ Alex의 Claude Code 스킬 모음입니다. 이 저장소 하나를 기준으로
 
 ## 들어 있는 것
 
-### alex-skills 플러그인 (이 저장소의 `skills/`, 27개)
+### alex-skills 플러그인 (이 저장소의 `skills/`, 28개)
 
 - 디자인/UI: ui-ux-pro-max, design, design-system, ui-styling, brand, banner-design, slides (nextlevelbuilder/ui-ux-pro-max-skill), taste-skill (Leonxlnx/taste-skill), impeccable (pbakaus/impeccable)
 - 브라우저: agent-browser (vercel-labs/agent-browser), webapp-testing
 - 스킬 찾기: find-skills (vercel-labs/skills)
 - 질문 공세: grill-me, grilling (mattpocock/skills)
+- 보안 감사: security-audit (cloudflare/security-audit-skill)
 - Anthropic 공식 (anthropics/skills): xlsx, frontend-design, canvas-design, algorithmic-art, theme-factory, brand-guidelines, doc-coauthoring, internal-comms, mcp-builder, slack-gif-creator, web-artifacts-builder, academy-guide, discernment-nudge
 
 ### 원래 저장소에서 바로 받는 플러그인

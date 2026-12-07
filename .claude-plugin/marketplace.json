@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "alex-skills",
-      "description": "Alex's skill set: design/UI (ui-ux-pro-max, taste, impeccable, frontend-design...), agent-browser, find-skills, xlsx and more, grill-me",
+      "description": "Alex's skill set: design/UI (ui-ux-pro-max, taste, impeccable, frontend-design...), agent-browser, find-skills, xlsx and more, grill-me, security-audit",
       "source": "./",
       "strict": false,
       "skills": [
@@ -32,6 +32,7 @@
         "./skills/impeccable",
         "./skills/internal-comms",
         "./skills/mcp-builder",
+        "./skills/security-audit",
         "./skills/slack-gif-creator",
         "./skills/slides",
         "./skills/taste-skill",
